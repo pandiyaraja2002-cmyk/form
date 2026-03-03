@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .one{
+            border: 3px solid;
+            height: 20px;
+            width: 150px;
+            background-color: bisque;
+        }
+        .three{
+            border: 3px solid;
+            background-color: bisque;
+        }
+        .two{
+            background-color: lightgray;
+            border: 2px solid;
+        }
+        .four{
+            text-align: center;
+        }
+        #one{
+            text-align: center;
+        }
+        #sub{
+            background-color: lightgreen;
+        }
+        #res{
+            background-color: lightcoral;
+        }
+    </style>
+</head>
+<body>
+    <fieldset class="three">
+        <legend class="one">Registration Form</legend>
+        <form  id="one">
+            <label for="fname">First Name :</label>
+            <input  class="two" type="text" name="fname" id="fname" placeholder="Enter your name" value="Pandi">
+            <br>
+            <label for="lname">Last Name :</label>
+            <input class="two" type="text" name="lname" id="lname" placeholder="Enter your name" value="M">
+            <br>
+            <label for="age">Age &nbsp;&nbsp; &nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&nbsp;:</label>
+            <input class="two" type="number" value="age" id="age" placeholder="Enter your age">
+            <br>
+            <label for="sex">Sex&nbsp; &nbsp; &nbsp; &nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;:</label>
+            <input type="radio" name="sex" value="male">
+            <label for="sex">male</label>
+            <input type="radio" name="sex" value="female">
+            <label for="sex">female</label>
+            <br>
+            <label for="phno">Phone no  &nbsp; &nbsp;:</label>
+            <input  class="two" type="number" name="phno" value="phno"id="phno" placeholder="9025072118">
+            <br>
+            <label for="email">Email ID&nbsp; &nbsp;  :</label>
+            <input class="two" type="email" name="email" value="abc@gmail.com" id="email" placeholder="Enter your Email ID">
+            <br>
+            <label for="pw">Password  &nbsp; :</label>
+            <input  class="two" type="password" name="pw" id="pw" placeholder="Enter your password" >
+            <br>
+            <br>
+            <div class="four">
+            <button id="sub">Submit</button>
+            <button id="res">Reset</button>
+            </div>
+
+
+        </form>
+    </fieldset>
+</body>
+</html>
